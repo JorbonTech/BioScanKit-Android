@@ -88,8 +88,8 @@
     <string name="language_pack_error_version">Dieses Paket wurde für eine andere Enzyklopädie-Version erstellt.</string>
     <string name="language_pack_error_download">Download fehlgeschlagen.</string>
     <string name="language_pack_error_need_download">Lade diese Sprache herunter, bevor du zu ihr wechselst.</string>
-    <string name="language_pack_empty">No language packs available</string>
-    <string name="language_pack_resume">Resume download</string>
-    <string name="language_pack_retry">Retry</string>
-    <string name="language_pack_download">Download</string>
+    <string name="language_pack_empty">Keine Sprachpakete verfügbar</string>
+    <string name="language_pack_resume">Download fortsetzen</string>
+    <string name="language_pack_retry">Erneut versuchen</string>
+    <string name="language_pack_download">Herunterladen</string>
 </resources>

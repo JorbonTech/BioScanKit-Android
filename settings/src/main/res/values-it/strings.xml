@@ -88,8 +88,8 @@
     <string name="language_pack_error_version">Questo pacchetto è stato creato per un’altra versione dell’enciclopedia.</string>
     <string name="language_pack_error_download">Download non riuscito.</string>
     <string name="language_pack_error_need_download">Scarica questa lingua prima di passare ad essa.</string>
-    <string name="language_pack_empty">No language packs available</string>
-    <string name="language_pack_resume">Resume download</string>
-    <string name="language_pack_retry">Retry</string>
-    <string name="language_pack_download">Download</string>
+    <string name="language_pack_empty">Nessun pacchetto lingua disponibile</string>
+    <string name="language_pack_resume">Riprendi download</string>
+    <string name="language_pack_retry">Riprova</string>
+    <string name="language_pack_download">Scarica</string>
 </resources>

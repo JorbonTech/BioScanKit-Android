@@ -88,8 +88,8 @@
     <string name="language_pack_error_version">このパックは別の図鑑バージョン用に作成されています。</string>
     <string name="language_pack_error_download">ダウンロードに失敗しました。</string>
     <string name="language_pack_error_need_download">この言語に切り替える前にダウンロードしてください。</string>
-    <string name="language_pack_empty">No language packs available</string>
-    <string name="language_pack_resume">Resume download</string>
-    <string name="language_pack_retry">Retry</string>
-    <string name="language_pack_download">Download</string>
+    <string name="language_pack_empty">利用できる言語パックはありません</string>
+    <string name="language_pack_resume">ダウンロードを再開</string>
+    <string name="language_pack_retry">再試行</string>
+    <string name="language_pack_download">ダウンロード</string>
 </resources>

@@ -88,8 +88,8 @@
     <string name="language_pack_error_version">Dit pakket is gemaakt voor een andere encyclopedieversie.</string>
     <string name="language_pack_error_download">Download mislukt.</string>
     <string name="language_pack_error_need_download">Download deze taal voordat je ernaar overschakelt.</string>
-    <string name="language_pack_empty">No language packs available</string>
-    <string name="language_pack_resume">Resume download</string>
-    <string name="language_pack_retry">Retry</string>
-    <string name="language_pack_download">Download</string>
+    <string name="language_pack_empty">Geen taalpakketten beschikbaar</string>
+    <string name="language_pack_resume">Download hervatten</string>
+    <string name="language_pack_retry">Opnieuw proberen</string>
+    <string name="language_pack_download">Downloaden</string>
 </resources>
