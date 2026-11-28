@@ -1,6 +1,5 @@
 plugins {
     id("com.android.library")
-    id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
@@ -19,7 +18,6 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-    kotlinOptions { jvmTarget = "17" }
 }
 
 dependencies {
@@ -48,7 +46,7 @@ val syncSharedAssets by tasks.registering(Copy::class) {
 }
 
 android.sourceSets.getByName("main").assets.srcDir(
-    layout.buildDirectory.dir("generated/sharedAssets")
+    layout.buildDirectory.dir("generated/sharedAssets").get().asFile
 )
 
 tasks.named("preBuild") { dependsOn(syncSharedAssets) }
