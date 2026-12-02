@@ -368,10 +368,12 @@ private fun INatureLifetimeCard(
                         Text(copy.lifetimeTitle, color = colors.primaryText, fontSize = 24.sp, lineHeight = 28.sp, fontWeight = FontWeight.Black)
                         Text(copy.lifetimeSubtitle, color = colors.green, fontSize = 15.sp, lineHeight = 18.sp, fontWeight = FontWeight.Bold)
                     }
-                    Spacer(Modifier.width(16.dp))
+                    Spacer(Modifier.width(12.dp))
                     // 与 iOS 一致使用 164dp；价格字号随容器自动缩小，避免长价格被裁掉。
+                    // 320dp 宽屏上价格框固定 148dp 会把标题列压到 88dp，
+                    // "Lifetime" 放不下就被拆成 "Lifetim / e"，所以最小宽度降到 128dp。
                     Column(
-                        Modifier.padding(top = 16.dp).widthIn(min = 148.dp, max = 164.dp)
+                        Modifier.padding(top = 16.dp).widthIn(min = 128.dp, max = 164.dp)
                             .clip(RoundedCornerShape(16.dp))
                             .background(colors.softGreenBackground)
                             .border(1.dp, colors.green.copy(alpha = 0.28f), RoundedCornerShape(16.dp))
