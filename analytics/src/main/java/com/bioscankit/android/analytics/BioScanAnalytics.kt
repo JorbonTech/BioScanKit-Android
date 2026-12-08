@@ -85,7 +85,11 @@ object BioScanAnalytics {
         postHogConfig.addBeforeSend { event ->
             val properties = event.properties ?: mutableMapOf()
             properties.putAll(protectedProperties)
-            event.copy(properties = properties)
+            if (configuration.shouldDropEvent?.invoke(event.event, properties) == true) {
+                null
+            } else {
+                event.copy(properties = properties)
+            }
         }
 
         PostHogAndroid.setup(appContext, postHogConfig)
